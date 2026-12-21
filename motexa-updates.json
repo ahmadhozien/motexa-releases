@@ -3,13 +3,13 @@
   "packageName": "com.motexa.os",
   "channels": {
     "stable": {
-      "versionName": "0.9",
-      "versionCode": 13,
+      "versionName": "0.9.1",
+      "versionCode": 14,
       "minSdk": 26,
-      "apkUrl": "https://raw.githubusercontent.com/ahmadhozien/motexa-releases/master/apks/Motexa_OS_Lite_v0.9.apk",
-      "sha256": "1b1229130c36f156141611c0c80847fdd2dac53415c862bd722ee9b309d3ba5c",
-      "sizeBytes": 993966,
-      "notes": "Smart Auto: calibrated lights plus adjustable local-time fallback; live calibration diagnostics. Read-only Bluetooth Classic OBD pilot with GPS speed fallback, live coolant/ECU voltage and RPM on Vehicle. Phone Audio Setup tests and Think 5 selection improvement. More efficient dashboard updates. Recalibrate lights while parked. Phone audio routing and OBD hardware compatibility still require testing."
+      "apkUrl": "https://raw.githubusercontent.com/ahmadhozien/motexa-releases/master/apks/Motexa_OS_Lite_v0.9.1.apk",
+      "sha256": "6079b0a2ef050eb592fd4306322174b6c7d5d9d3ad074440e98121fffaf4692f",
+      "sizeBytes": 1010350,
+      "notes": "Audio Control: saved desired phone/car profile (not applied to Think 5), actual local audio endpoint discovery, optional parked speaker and microphone-level tests, and compatibility reports. No projection routing control; actual head-unit and phone compatibility needs parked testing."
     },
     "beta": null
   }

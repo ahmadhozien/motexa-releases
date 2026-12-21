@@ -1,6 +1,16 @@
 # motexa-releases
 
-## Current pilot: v0.9 (build 13)
+## Current pilot: v0.9.1 (build 14)
+
+On an existing Motexa install, open **Settings → Motexa Update Center → Check for updates** on Stable, then download and approve installation while parked.
+
+- [Download v0.9.1 APK](https://raw.githubusercontent.com/ahmadhozien/motexa-releases/master/apks/Motexa_OS_Lite_v0.9.1.apk)
+- [Update feed](https://raw.githubusercontent.com/ahmadhozien/motexa-releases/master/motexa-updates.json)
+- Audio Control: saved desired mic/call/media preferences, local audio device inventory, and optional parked speaker/microphone-level diagnostics. The preferences are **not applied to Think 5**; local tests do not establish remote phone routing.
+- APK signature, package/version, metadata and regression tests passed. Actual TS7/Think 5 behavior still needs parked testing.
+- Previous layouts, OBD pilot, Smart Auto, and the OTA update mechanism remain.
+
+## Archived pilot: v0.9 (build 13)
 
 If v0.8.2 is installed, use **Settings → Motexa Update Center → Check for updates** (Stable). Install while parked; Android installation approval is required.
 
