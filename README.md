@@ -1,5 +1,17 @@
 # motexa-releases
 
+## Current pilot: v0.9 (build 13)
+
+If v0.8.2 is installed, use **Settings → Motexa Update Center → Check for updates** (Stable). Install while parked; Android installation approval is required.
+
+- [Download v0.9 APK](https://raw.githubusercontent.com/ahmadhozien/motexa-releases/master/apks/Motexa_OS_Lite_v0.9.apk)
+- [Update feed](https://raw.githubusercontent.com/ahmadhozien/motexa-releases/master/motexa-updates.json)
+- Smart Auto: re-run lights calibration, then use adjustable clock fallback when the head unit does not publish a reliable lighting signal (06:00 / 18:00 default).
+- Experimental read-only Bluetooth Classic OBD integration, pending hardware testing. Phone audio setup and test guidance; no forced microphone or audio routing. Existing preferences remain.
+- APK build, signature, parser/policy and regression tests passed. Actual head-unit behavior of v0.9, OBD connection and microphone routing still require parked tests.
+
+### Archived v0.8.x bootstrap / OTA test instructions (historical)
+
 ## Motexa OS Lite — OTA pilot
 
 This public repository contains signed APK files and the update manifest only. No source code or private signing key is published here.

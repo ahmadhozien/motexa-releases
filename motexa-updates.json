@@ -3,13 +3,13 @@
   "packageName": "com.motexa.os",
   "channels": {
     "stable": {
-      "versionName": "0.8.2",
-      "versionCode": 12,
+      "versionName": "0.9",
+      "versionCode": 13,
       "minSdk": 26,
-      "apkUrl": "https://raw.githubusercontent.com/ahmadhozien/motexa-releases/master/apks/Motexa_OS_Lite_v0.8.2.apk",
-      "sha256": "feb002adb6465902ac08bd465ed816f57e94bbcc20c597294453dd1fd110e32c",
-      "sizeBytes": 973486,
-      "notes": "OTA pilot test: verified Motexa GitHub update source; updated Update Center source label. Your dashboard, appearance and shortcut preferences are preserved."
+      "apkUrl": "https://raw.githubusercontent.com/ahmadhozien/motexa-releases/master/apks/Motexa_OS_Lite_v0.9.apk",
+      "sha256": "1b1229130c36f156141611c0c80847fdd2dac53415c862bd722ee9b309d3ba5c",
+      "sizeBytes": 993966,
+      "notes": "Smart Auto: calibrated lights plus adjustable local-time fallback; live calibration diagnostics. Read-only Bluetooth Classic OBD pilot with GPS speed fallback, live coolant/ECU voltage and RPM on Vehicle. Phone Audio Setup tests and Think 5 selection improvement. More efficient dashboard updates. Recalibrate lights while parked. Phone audio routing and OBD hardware compatibility still require testing."
     },
     "beta": null
   }
