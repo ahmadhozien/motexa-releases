@@ -1,1 +1,26 @@
 # motexa-releases
+
+## Motexa OS Lite — OTA pilot
+
+This public repository contains signed APK files and the update manifest only. No source code or private signing key is published here.
+
+### Test in your parked vehicle
+
+1. [Download and install the linked bootstrap: Motexa OS Lite v0.8.1](https://raw.githubusercontent.com/ahmadhozien/motexa-releases/master/apks/Motexa_OS_Lite_v0.8.1.apk) (build 11).
+2. Connect the head unit to Wi-Fi and open Motexa. The official pilot feed is preconfigured, and automatic checks are enabled by default when no explicit preference has been saved.
+3. Open **Settings → Motexa Update Center**, select **Stable**, and check for updates if necessary.
+4. Version **0.8.2** (build 12) should appear. Download it and confirm installation through Android's system installer. As usual, Android may require permission to install from Motexa.
+5. Reopen Motexa and verify build 12 and your existing layout and app preferences.
+
+If you already have v0.8, you can configure the full HTTPS feed directly instead of installing the bootstrap:
+
+[Update manifest (raw JSON)](https://raw.githubusercontent.com/ahmadhozien/motexa-releases/master/motexa-updates.json)
+
+The update channel currently has a pilot build, not a production release. Existing layout and telemetry limitations remain; do not use the prototype as a safety-critical instrument. Test only while parked. Android installation approval is required.
+
+### Artifact archive
+
+- [v0.8.1 — initial linked installer](https://raw.githubusercontent.com/ahmadhozien/motexa-releases/master/apks/Motexa_OS_Lite_v0.8.1.apk)
+- [v0.8.2 — OTA test package](https://raw.githubusercontent.com/ahmadhozien/motexa-releases/master/apks/Motexa_OS_Lite_v0.8.2.apk)
+
+Versioned APKs are retained as immutable release artifacts in this repository. The feed includes the exact size, SHA-256, package ID, version code and minimum Android version.

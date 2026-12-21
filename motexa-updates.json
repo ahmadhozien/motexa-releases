@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "packageName": "com.motexa.os",
+  "channels": {
+    "stable": {
+      "versionName": "0.8.2",
+      "versionCode": 12,
+      "minSdk": 26,
+      "apkUrl": "https://raw.githubusercontent.com/ahmadhozien/motexa-releases/master/apks/Motexa_OS_Lite_v0.8.2.apk",
+      "sha256": "feb002adb6465902ac08bd465ed816f57e94bbcc20c597294453dd1fd110e32c",
+      "sizeBytes": 973486,
+      "notes": "OTA pilot test: verified Motexa GitHub update source; updated Update Center source label. Your dashboard, appearance and shortcut preferences are preserved."
+    },
+    "beta": null
+  }
+}
