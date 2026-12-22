@@ -3,13 +3,13 @@
   "packageName": "com.motexa.os",
   "channels": {
     "stable": {
-      "versionName": "0.9.1",
-      "versionCode": 14,
+      "versionName": "0.9.2",
+      "versionCode": 15,
       "minSdk": 26,
-      "apkUrl": "https://raw.githubusercontent.com/ahmadhozien/motexa-releases/master/apks/Motexa_OS_Lite_v0.9.1.apk",
-      "sha256": "6079b0a2ef050eb592fd4306322174b6c7d5d9d3ad074440e98121fffaf4692f",
-      "sizeBytes": 1010350,
-      "notes": "Audio Control: saved desired phone/car profile (not applied to Think 5), actual local audio endpoint discovery, optional parked speaker and microphone-level tests, and compatibility reports. No projection routing control; actual head-unit and phone compatibility needs parked testing."
+      "apkUrl": "https://raw.githubusercontent.com/ahmadhozien/motexa-releases/master/apks/Motexa_OS_Lite_v0.9.2.apk",
+      "sha256": "4b1aaa9d4895aa3ddb4496d1ba6589e3a6e4acfa8805d7d7ca00c0ac529ca458",
+      "sizeBytes": 1026734,
+      "notes": "Head-unit signals: repeatable lighting-setting calibration, read-only firmware candidate discovery and compatibility report. Offline satellite GPS diagnostics and independent speed-quality validation; raw firmware speed candidates remain diagnostic only. Recalibrate lights while parked. Actual TS7 integration remains unverified."
     },
     "beta": null
   }

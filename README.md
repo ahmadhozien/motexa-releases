@@ -1,6 +1,17 @@
 # motexa-releases
 
-## Current pilot: v0.9.1 (build 14)
+## Current pilot: v0.9.2 (build 15)
+
+On an existing Motexa install, open **Settings → Motexa Update Center → Check for updates** on Stable, then download and approve installation while parked.
+
+- [Download v0.9.2 APK](https://raw.githubusercontent.com/ahmadhozien/motexa-releases/master/apks/Motexa_OS_Lite_v0.9.2.apk)
+- [Update feed](https://raw.githubusercontent.com/ahmadhozien/motexa-releases/master/motexa-updates.json)
+- Head-unit signals: read-only discovery of lighting and speed setting candidates; park and run the OFF/ON/OFF lights calibration again. A verified binary lighting setting is preferred; if unavailable the existing calibrated Android/brightness or clock strategies remain available.
+- Offline GPS speed diagnostics: local GPS permission/provider/visible and used satellites where available, speed quality independent of position/trip quality. Raw firmware speed candidates are diagnostic only and are not used as dashboard speed.
+- Firmware-specific services are identified via package metadata only. No root, MCU writes, private vendor interface calls, or CAN control. Actual TS7 behavior requires the owner's parked diagnostics.
+- APK and signature, feed metadata, and seven pure policy/regression suites passed.
+
+## Archived pilot: v0.9.1 (build 14)
 
 On an existing Motexa install, open **Settings → Motexa Update Center → Check for updates** on Stable, then download and approve installation while parked.
 
