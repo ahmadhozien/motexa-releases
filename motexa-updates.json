@@ -3,13 +3,13 @@
   "packageName": "com.motexa.os",
   "channels": {
     "stable": {
-      "versionName": "0.10",
-      "versionCode": 16,
+      "versionName": "0.11",
+      "versionCode": 17,
       "minSdk": 26,
-      "apkUrl": "https://raw.githubusercontent.com/ahmadhozien/motexa-releases/master/apks/Motexa_OS_Lite_v0.10.apk",
-      "sha256": "4daa5e14bb0824593cc323e84f06236abf7f53f0512387eabb037adcb6b752a8",
-      "sizeBytes": 1039022,
-      "notes": "Hardware Engine: Vgate iCar2 BT3.0 reference; capability discovery, supported Mode 01 speed/RPM/coolant/ECU voltage, foreground bounded reconnect, fresh OBD/GPS source handling. Shared ELM serial simulator and regression tests passed. Physical head-unit/adapter/ECU tests pending. Existing layouts retained."
+      "apkUrl": "https://raw.githubusercontent.com/ahmadhozien/motexa-releases/master/apks/Motexa_OS_Lite_v0.11.apk",
+      "sha256": "3e494a3ad0cd9bcfefbd29808abb9b02844c651b7ec0c791111b9a595ea7d4e3",
+      "sizeBytes": 1055406,
+      "notes": "Advanced Vehicle Data Engine: 15 supported Mode 01 PIDs, prioritized polling, fresh source-aware readings, calculated fuel economy when supported. Simulator 2.0: eight parked demo scenarios, real OBD/GPS isolated. JVM simulator and regression suites passed; physical Android/OBD/ECU validation pending. Existing themes and features retained."
     },
     "beta": null
   }

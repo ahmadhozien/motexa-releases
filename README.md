@@ -1,6 +1,15 @@
 # motexa-releases
 
-## Current stable pilot: v0.10 (build 16)
+## Current stable pilot: v0.11 (build 17)
+
+Open **Settings → Motexa Update Center → Check for updates** on Stable, then download and approve installation while parked.
+
+- [Download v0.11 APK](https://raw.githubusercontent.com/ahmadhozien/motexa-releases/master/apks/Motexa_OS_Lite_v0.11.apk)
+- Advanced Vehicle Data Engine: 15 supported standard Mode 01 PIDs, priority polling, source-aware fresh values and calculated fuel economy only from valid ECU fuel rate and speed.
+- Simulator 2.0: open Vehicle → Simulator 2.0 → Start parked demo. Eight local synthetic scenarios use the shared ELM framing/engine; real OBD disconnects and GPS trip pauses. Demo stops on leaving Motexa.
+- JVM simulator and regression tests passed. Physical Android/head-unit/Vgate/ECU validation remains pending. Existing themes, launcher and access features retained.
+
+## Archived pilot: v0.10 (build 16)
 
 On an existing Motexa install, open **Settings → Motexa Update Center → Check for updates** on Stable, then download and approve installation while parked.
 
