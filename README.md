@@ -1,6 +1,15 @@
 # motexa-releases
 
-## Current pilot: v0.9.2 (build 15)
+## Current stable pilot: v0.10 (build 16)
+
+On an existing Motexa install, open **Settings → Motexa Update Center → Check for updates** on Stable, then download and approve installation while parked.
+
+- [Download v0.10 APK](https://raw.githubusercontent.com/ahmadhozien/motexa-releases/master/apks/Motexa_OS_Lite_v0.10.apk)
+- Hardware Engine: Vgate iCar2 Bluetooth 3.0 (Classic SPP) reference; standard read-only OBD-II telemetry, capability discovery, bounded foreground reconnect and GPS fallback.
+- JVM ELM stream simulator and regression tests passed. Physical adapter, head-unit and vehicle compatibility have not yet been verified.
+- Existing layouts retained, with hardware status and capability feedback.
+
+## Archived pilot: v0.9.2 (build 15)
 
 On an existing Motexa install, open **Settings → Motexa Update Center → Check for updates** on Stable, then download and approve installation while parked.
 
