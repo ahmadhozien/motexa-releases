@@ -3,13 +3,13 @@
   "packageName": "com.motexa.os",
   "channels": {
     "stable": {
-      "versionName": "0.11",
-      "versionCode": 17,
+      "versionName": "0.12",
+      "versionCode": 18,
       "minSdk": 26,
-      "apkUrl": "https://raw.githubusercontent.com/ahmadhozien/motexa-releases/master/apks/Motexa_OS_Lite_v0.11.apk",
-      "sha256": "3e494a3ad0cd9bcfefbd29808abb9b02844c651b7ec0c791111b9a595ea7d4e3",
-      "sizeBytes": 1055406,
-      "notes": "Advanced Vehicle Data Engine: 15 supported Mode 01 PIDs, prioritized polling, fresh source-aware readings, calculated fuel economy when supported. Simulator 2.0: eight parked demo scenarios, real OBD/GPS isolated. JVM simulator and regression suites passed; physical Android/OBD/ECU validation pending. Existing themes and features retained."
+      "apkUrl": "https://raw.githubusercontent.com/ahmadhozien/motexa-releases/master/apks/Motexa_OS_Lite_v0.12.apk",
+      "sha256": "2cc096b9a45b6a77d0f98e23931612e3896ad4ff6e5a97f14a08e91b7c4e08db",
+      "sizeBytes": 1079982,
+      "notes": "Diagnostics Engine: parked read-only scan, MIL, stored/pending/permanent DTCs, conditional freeze frame and VIN, bilingual offline definitions and VIN-redacted report. Simulator 2.0 adds five fault/reply scenarios; previous features retained. JVM tests passed; physical Android/head-unit/adapter/ECU validation pending."
     },
     "beta": null
   }

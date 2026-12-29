@@ -1,6 +1,15 @@
 # motexa-releases
 
-## Current stable pilot: v0.11 (build 17)
+## Current stable pilot: v0.12 (build 18)
+
+Open **Settings → Motexa Update Center → Check for updates** on Stable, then download and approve installation while parked.
+
+- [Download v0.12 APK](https://raw.githubusercontent.com/ahmadhozien/motexa-releases/master/apks/Motexa_OS_Lite_v0.12.apk)
+- Motexa Diagnostics Engine: parked, explicit read-only scan, MIL, stored/pending/permanent DTCs, conditional frame 0 and VIN. Offline English/Arabic code definitions and VIN-redacted text reports.
+- Simulator 2.0: 13 total scenarios; five added fault/reply scenarios. Vehicle → Simulator 2.0 → Fault · misfire → Open Diagnostics → Scan vehicle.
+- JVM diagnostics and regression tests passed. Physical adapter/ECU and Android head-unit validation remain pending. Existing layouts and features retained.
+
+## Archived pilot: v0.11 (build 17)
 
 Open **Settings → Motexa Update Center → Check for updates** on Stable, then download and approve installation while parked.
 
