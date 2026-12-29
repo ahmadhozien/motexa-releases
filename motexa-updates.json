@@ -3,13 +3,13 @@
   "packageName": "com.motexa.os",
   "channels": {
     "stable": {
-      "versionName": "0.12",
-      "versionCode": 18,
+      "versionName": "0.13",
+      "versionCode": 19,
       "minSdk": 26,
-      "apkUrl": "https://raw.githubusercontent.com/ahmadhozien/motexa-releases/master/apks/Motexa_OS_Lite_v0.12.apk",
-      "sha256": "2cc096b9a45b6a77d0f98e23931612e3896ad4ff6e5a97f14a08e91b7c4e08db",
-      "sizeBytes": 1079982,
-      "notes": "Diagnostics Engine: parked read-only scan, MIL, stored/pending/permanent DTCs, conditional freeze frame and VIN, bilingual offline definitions and VIN-redacted report. Simulator 2.0 adds five fault/reply scenarios; previous features retained. JVM tests passed; physical Android/head-unit/adapter/ECU validation pending."
+      "apkUrl": "https://raw.githubusercontent.com/ahmadhozien/motexa-releases/master/apks/Motexa_OS_Lite_v0.13.apk",
+      "sha256": "38699516eb4d11539ff90ba220d2982ca747d60c94beaedae1c9251418f32f7e",
+      "sizeBytes": 1292370,
+      "notes": "UI Redesign pilot phase 1: Lounge Cards and Sport Gauge, five themes and four accents, native bottom dock, Classic layouts, existing vehicle diagnostics and simulator retained. 11 JVM suites passed; actual Android/head-unit display, installation and hardware validation pending."
     },
     "beta": null
   }
